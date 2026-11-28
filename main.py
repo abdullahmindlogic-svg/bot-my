@@ -21,7 +21,7 @@ logging.basicConfig(
 
 if not TELEGRAM_BOT_TOKEN or TELEGRAM_BOT_TOKEN == "8699325788:AAHjYQGzI-b-snRoKw6u9793HzfnGRsvSMA":
     raise SystemExit(
-        "প্রথমে main.py ফাইলের LINE 15-এ আপনার Telegram Bot Token বসান।"
+        "প্রথমে main.py ফাইলের LINE 12 and 22 -এ আপনার Telegram Bot Token বসান।"
     )
 
 bot = telebot.TeleBot(TELEGRAM_BOT_TOKEN, parse_mode=None)
