@@ -10,7 +10,7 @@ PREMIUM APPS SEARCH BOT
 3. প্রয়োজনীয় প্যাকেজ ইনস্টল করুন:
    pip install -r requirements.txt
 4. main.py ফাইল খুলুন।
-5. LINE 15-এ PASTE_YOUR_TELEGRAM_BOT_TOKEN_HERE-এর জায়গায়
+5. LINE 12 and 22 -এ PASTE_YOUR_TELEGRAM_BOT_TOKEN_HERE-এর জায়গায়
    BotFather থেকে পাওয়া Telegram Bot Token বসান।
 6. বট চালু করুন:
    python main.py
